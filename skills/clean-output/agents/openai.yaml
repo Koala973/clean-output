@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean Output"
+  short_description: "Strip taglines, helper text, secondary badges, and parenthetical noise across UI, reports, docs, and code"
+  default_prompt: "Apply the clean-output skill to produce or review this deliverable, removing slogans, secondary labels, defensive tags, title suffixes, and helper text."
