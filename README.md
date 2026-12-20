@@ -72,4 +72,4 @@ Before delivery, it runs a four-step cut check ending with the cover test: cover
 
 - [Antigravity Lead Codex](https://github.com/Koala973/antigravity-lead-codex) — visual side-pane console for running and steering OpenAI Codex CLI inside Google Antigravity ([Live Demo](https://koala973.github.io/antigravity-lead-codex/app.html?demo=1)).
 
-[License](LICENSE)
+[MITNC-1.0 License](LICENSE)

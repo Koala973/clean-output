@@ -72,4 +72,4 @@ bash scripts/install.sh --unlock
 
 - [Antigravity Lead Codex](https://github.com/Koala973/antigravity-lead-codex) — 在 Google Antigravity 侧栏直接管理、实时纠偏与逐行批注 OpenAI Codex 任务（[免安装在线演示](https://koala973.github.io/antigravity-lead-codex/app.html?demo=1&lang=zh-CN)）。
 
-[开源协议](LICENSE)
+[MITNC-1.0 协议](LICENSE)
